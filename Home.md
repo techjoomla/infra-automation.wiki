@@ -30,6 +30,9 @@ Once the software is set up a virtual host needs to be created so that users can
 - ssl_cert_file_path (The SSL certificate path in case you want to use a pre-created key & cert)
 - ssl_selfsigned  (Set this to 1 in case you wish to use a self-signed certificate)
 
+The virtual host are created in NGINX, APache and a FPM pool is created for each site. 
+- The files for the vhost are present in /var/www/site_server_name
+- PHP My Admin is not installed, so you can download Adminer (http://adminer.org/) and place the file anywhere in your local
 
 ### Examples
 Set up a PHP 5.6 virtualhost on ttpl55, with self signed SSL certificate so it loads on https://ttpl55.local/
