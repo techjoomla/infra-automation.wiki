@@ -1,8 +1,4 @@
-# TTPL IT Automation
-
-The repository contains a toolkit to automate various IT tasks. Each activity is defined in an ansible script.
-
-# Tools Available
+The repository contains a toolkit to automate various IT tasks. Each activity is defined in an ansible script. Following is a list of tools available
 
 ## environment-setup.yml
 Sets up the target environment with required development tools like Geany, GIT and a LAMP + LEMP stack. 
