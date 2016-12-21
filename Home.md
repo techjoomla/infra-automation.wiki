@@ -5,7 +5,22 @@ The repository contains a toolkit to automate various IT tasks. Each activity is
 # Tools Available
 
 ## environment-setup.yml
-Sets up the target environment with required development tools like Geany, GIT and a LAMP + LEMP stack. To know more about what software the script installs [go here](list-of-installed-software)
+Sets up the target environment with required development tools like Geany, GIT and a LAMP + LEMP stack. 
+
+### The ansible script installs the following software
+
+- Google Chrome Browser
+- Geany Editor and Plugins
+- GIT
+- Composer, and also makes composer available globally i.e. you can simply type composer
+- Codeception
+- PhantomJS
+- Filezilla
+- Meld
+- Apache 2
+- NGINX
+- PHP 5.6 & 7.0
+- PHPCS & the Joomla standard
 
 ## create-site.yml
 
