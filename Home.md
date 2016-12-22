@@ -17,6 +17,7 @@ Sets up the target environment with required development tools like Geany, GIT a
 - NGINX
 - PHP 5.6 & 7.0
 - PHPCS & the Joomla standard
+- Ansible
 
 ## create-site.yml
 
